@@ -1,0 +1,21 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  mod:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # The version the README says the mod is tested on.
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code@2.1.352
+      - name: Validate the mod
+        run: claude plugin validate .
+      - name: Test the mod
+        run: claude plugin test .

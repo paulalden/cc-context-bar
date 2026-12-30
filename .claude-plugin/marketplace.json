@@ -1,0 +1,13 @@
+{
+  "name": "cc-context-bar",
+  "owner": {
+    "name": "Paul Alden"
+  },
+  "description": "cc-context-bar: a Claude Code mod that shows what fills the context window as a bar above the prompt.",
+  "plugins": [
+    {
+      "name": "context-bar",
+      "source": "./"
+    }
+  ]
+}

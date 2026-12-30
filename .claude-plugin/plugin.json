@@ -1,6 +1,13 @@
 {
   "name": "context-bar",
-  "version": "0.1.0",
-  "description": "The context window as a stacked bar above the prompt, one colour per /context category",
+  "version": "0.2.0",
+  "description": "Shows what fills Claude's context window as a coloured bar above the prompt, one colour per /context category, with the detail on hover.",
+  "author": {
+    "name": "Paul Alden"
+  },
+  "homepage": "https://github.com/paulalden/cc-context-bar",
+  "repository": "https://github.com/paulalden/cc-context-bar",
+  "license": "MIT",
+  "keywords": ["context", "tokens", "usage", "mod"],
   "types": "./types/index.d.ts"
 }
