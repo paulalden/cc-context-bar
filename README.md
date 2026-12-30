@@ -24,7 +24,9 @@ Tools that load on demand are left out, as they take no space until used.
 | Desktop app, VS Code | on hover | hover a colour |
 | Terminal, fullscreen (`/tui`) | on hover | hover a colour |
 | Terminal, default | always, with sizes | `/context` |
-| Mobile | always, with sizes | none |
+
+The Claude mobile app doesn't show the bar. Over Remote Control, what a mod draws
+[appears on your computer](https://code.claude.com/docs/en/plugins/mods/overview#where-mods-run).
 
 Hovering a colour says what it is and how much it takes. For MCP tools,
 skills, memory files, agents and messages it also lists what is inside,
